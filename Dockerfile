@@ -1,4 +1,4 @@
-FROM python:3.15-rc-slim-trixie
+FROM python:3.15-rc-alpine3.22
 # EXPOSE 5000 # Gunicorn will listen on port 80 
 WORKDIR /app
 COPY requirements.txt .
